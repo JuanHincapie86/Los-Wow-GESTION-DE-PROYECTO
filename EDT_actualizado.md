@@ -2,8 +2,8 @@
 
 **Proyecto:** Báscula Digital Inteligente con ESP32, Conectividad BLE y Sistema de Recomendaciones por IA
 **Materia:** Gestión de Proyectos / Proyecto Integrador, Universidad del Valle
-**Equipo:** Juan David García (Project Manager), Juan José Hincapié (Product Owner), Alejandro Luna (Scrum Master), Sebastián Zácipa (Desarrollador), Joseph Gabriel Lerma Delgado
-**Fuente de alcance:** Acta de constitución (septiembre a 8 de noviembre de 2026, 10 semanas)
+**Equipo:** Juan David García (Project Manager), Juan José Hincapié (Product Owner), Alejandro Luna (Scrum Master), Sebastián Zácipa (Desarrollador), Joseph Gabriel Lerma Delgado (Desarrollador)
+**Fuente de alcance:** Acta de constitución (30 de agosto a 8 de noviembre de 2026, 10 semanas)
 
 ---
 
