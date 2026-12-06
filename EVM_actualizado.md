@@ -182,7 +182,8 @@ Para cada semana sumamos lo de esa semana más lo que ya traíamos acumulado de 
 
 Con los valores acumulados del Paso B, la curva queda así:
 
-![Curva S del proyecto con PV, EV y AC hasta la semana 7](curva_s.png)
+<img width="748" height="422" alt="image" src="https://github.com/user-attachments/assets/33861f4f-cd82-4557-a1fe-1fcd73ca6c7e" />
+
 
 * **Línea azul (PV):** Va completa desde el día cero hasta la semana 10 porque es nuestro plan original.
 * **Línea verde (EV):** Llega hasta la semana 7. Se ve claramente cómo en la semana 5 se queda rezagada por debajo del plan y cómo se acerca a él en las semanas 6 y 7.
@@ -224,7 +225,8 @@ $$\text{SPI} = \frac{\text{EV}}{\text{PV}} \qquad \text{CPI} = \frac{\text{EV}}{
 | **6** | $6,900,000 | $6,200,000 | $7,100,000 | −$700,000 | −$900,000 | 0.90 | 0.87 |
 | **7** | $8,500,000 | $8,100,000 | $8,800,000 | −$400,000 | −$700,000 | 0.95 | 0.92 |
 
-![SPI y CPI por semana](indices_spi_cpi.png)
+<img width="751" height="422" alt="image" src="https://github.com/user-attachments/assets/92860532-6e17-4d75-9c4f-a8b5d546e891" />
+
 
 ### Semana 5 (el bache de la App)
 
